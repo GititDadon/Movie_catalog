@@ -180,3 +180,81 @@ input {
 input:focus {
   outline: 2px solid #818cf8;
 }
+
+/* Part C - TanStack Query */
+
+.add-movie-panel {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.add-movie-panel h2 {
+  margin-top: 0;
+}
+
+.movie-form-fields {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 16px;
+}
+
+.movie-form-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.movie-form-fields input {
+  width: 100%;
+}
+
+select {
+  width: 100%;
+  padding: 13px;
+  background: #0f172a;
+  color: white;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.movie-link {
+  display: block;
+  color: white;
+  text-decoration: none;
+}
+
+.delete-button {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  background: #7f1d1d;
+  color: #fecaca;
+}
+
+.delete-button:hover {
+  background: #991b1b;
+}
+
+.error {
+  color: #fca5a5;
+}
+
+.success {
+  color: #86efac;
+}
+
+@media (max-width: 600px) {
+  .movie-form-fields {
+    grid-template-columns: 1fr;
+  }
+}
